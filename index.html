@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бекетова Ольга Борисовна — учитель-логопед</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--milk:#FAF7F2;--white:#fff;--beige:#F1EAE0;--line:#E2D6C5;--green:#3C5944;--green2:#567B5E;--soft:#EAF1EC;--text:#243028;--muted:#5D6B61;--sh:0 8px 24px rgba(36,48,40,.08);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--milk);color:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--green);text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--green);line-height:1.2}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:fixed;inset:0 0 auto;z-index:100;background:rgba(250,247,242,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(226,214,197,.6)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:10px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--green2),var(--green));color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem}
+.logo span{font-family:var(--serif);font-weight:700;color:var(--green);font-size:1rem;line-height:1.1}
+.logo small{display:block;font-family:var(--sans);font-size:.65rem;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.menu{display:none;gap:18px;font-size:.85rem;font-weight:500}
+.menu a:hover{color:var(--green2)}
+.actions{display:flex;gap:8px;align-items:center}
+.burger{width:42px;height:42px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;gap:4px;padding:10px}
+.burger i{display:block;width:100%;height:2px;background:var(--green);border-radius:2px;transition:.3s}
+.burger.on i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.on i:nth-child(2){opacity:0}
+.burger.on i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mob{position:fixed;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--sh);padding:14px 18px 20px;display:flex;flex-direction:column;gap:4px;transform:translateY(-130%);transition:.35s;z-index:99}
+.mob.open{transform:none}
+.mob a{padding:11px 12px;border-radius:10px;font-weight:500}
+.mob a:hover{background:var(--soft)}
+@media(min-width:980px){.menu{display:flex}.burger,.mob{display:none}}
+.hero{padding:104px 0 56px;position:relative}
+.hero:before{content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(122,158,130,.18),transparent 70%)}
+.grid{display:grid;gap:30px;align-items:center;position:relative}
+.tag{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--soft);color:var(--green);font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);margin-bottom:10px}
+.role{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,3vw,1.45rem);color:var(--green2);margin-bottom:16px}
+.hero p.lead{color:var(--muted);max-width:540px;margin-bottom:22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.btn{padding:12px 22px;border-radius:99px;font-weight:600;font-size:.9rem;display:inline-flex;align-items:center;gap:8px}
+.p{background:var(--green);color:#fff;box-shadow:0 8px 20px rgba(60,89,68,.25)}
+.o{background:#fff;color:var(--green);border:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:14px;font-size:.84rem;color:var(--muted)}
+.portrait{position:relative;max-width:370px;margin:0 auto;width:100%}
+.pframe{aspect-ratio:4/5;border-radius:28px 28px 28px 76px;overflow:hidden;border:6px solid #fff;box-shadow:0 20px 50px rgba(36,48,40,.15);background:linear-gradient(145deg,var(--beige),var(--soft));position:relative}
+.pframe img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;right:-6px;bottom:16px;background:#fff;padding:10px 14px;border-radius:14px;box-shadow:var(--sh);font-size:.75rem;max-width:200px}
+.badge b{display:block;color:var(--green);font-size:.82rem}
+@media(min-width:820px){.hero{padding:130px 0 80px}.grid{grid-template-columns:1.15fr .85fr;gap:40px}.portrait{margin:0}}
+section{padding:56px 0;scroll-margin-top:74px}
+.alt{background:#fff;border-block:1px solid rgba(226,214,197,.45)}
+.head{margin-bottom:30px;max-width:640px}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green2);margin-bottom:6px}
+.head h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:8px}
+.head p{color:var(--muted);font-size:.94rem}
+.card{background:#fff;border-radius:18px;padding:22px;border:1px solid rgba(226,214,197,.7);box-shadow:0 4px 14px rgba(36,48,40,.04)}
+.alt .card{background:var(--milk)}
+.about{display:grid;gap:18px}
+.about p{color:var(--muted);font-size:.94rem;margin-bottom:10px}
+.facts{display:flex;flex-direction:column;gap:12px}
+.fact{display:flex;gap:12px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.fact:last-child{border:0;padding:0}
+.fact i{width:36px;height:36px;border-radius:10px;background:var(--soft);color:var(--green);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:.8rem;flex-shrink:0}
+.fact h4{font-family:var(--sans);font-size:.86rem;margin-bottom:2px}
+.fact p{font-size:.82rem;color:var(--muted)}
+@media(min-width:820px){.about{grid-template-columns:1.1fr .9fr;gap:24px}}
+.acts{display:grid;gap:14px}
+.act{background:#fff;border-radius:18px;padding:20px;border:1px solid rgba(226,214,197,.7);transition:.3s}
+.act:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.act b{font-family:var(--serif);font-size:1.4rem;color:#7A9E82;display:block;margin-bottom:4px}
+.act h3{font-size:1.15rem;margin-bottom:6px}
+.act p{font-size:.86rem;color:var(--muted)}
+@media(min-width:620px){.acts{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.acts{grid-template-columns:repeat(3,1fr)}}
+.sub{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green2);margin:22px 0 12px;display:flex;align-items:center;gap:10px}
+.sub:after{content:"";flex:1;height:1px;background:var(--line)}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:620px){.gal{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media(min-width:980px){.gal.g4{grid-template-columns:repeat(4,1fr)}}
+.doc{background:#fff;border-radius:12px;overflow:hidden;border:1px solid rgba(226,214,197,.7);text-align:left;width:100%;padding:0;transition:.3s;display:flex;flex-direction:column;cursor:pointer}
+.alt .doc{background:var(--milk)}
+.doc:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.box{position:relative;aspect-ratio:4/3;min-height:130px;background:linear-gradient(135deg,var(--beige),var(--soft));overflow:hidden;display:grid;place-items:center}
+.box img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.doc:hover .box img{transform:scale(1.04)}
+.zoom{position:absolute;right:8px;bottom:8px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;font-size:.8rem;color:var(--green)}
+.info{padding:11px;display:flex;flex-direction:column;gap:4px;flex:1}
+.dtag{align-self:flex-start;font-size:.64rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:99px;background:var(--soft);color:var(--green)}
+.dtitle{font-size:.84rem;font-weight:700;line-height:1.3}
+.dmeta{font-size:.72rem;color:var(--muted);line-height:1.35}
+.meth{display:grid;gap:18px}
+@media(min-width:760px){.meth{grid-template-columns:repeat(2,1fr)}}
+.meth .mb{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meth h3{font-size:1.2rem}
+.meth p{font-size:.86rem;color:var(--muted)}
+.meth .ma{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+.contacts{background:linear-gradient(135deg,var(--green),#2E4634);color:#fff;border-radius:24px;padding:30px 22px;display:grid;gap:22px}
+.contacts h2{color:#fff;font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:8px}
+.contacts p{color:rgba(255,255,255,.85);font-size:.92rem}
+.clist{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.clist b{display:block;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#C9DFCE;margin-bottom:2px}
+.clist span{font-size:.9rem}
+@media(min-width:760px){.contacts{grid-template-columns:1.2fr .8fr;padding:40px;align-items:center}}
+footer{background:#fff;border-top:1px solid rgba(226,214,197,.55);padding:22px 0;text-align:center;font-size:.8rem;color:var(--muted)}
+footer b{color:var(--green);font-family:var(--serif);font-size:1rem}
+.lb{position:fixed;inset:0;z-index:2000;background:rgba(20,28,23,.93);backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;opacity:0;pointer-events:none;transition:.3s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:100%;max-height:74vh;border-radius:10px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);object-fit:contain}
+.lb .cap{color:#fff;text-align:center;max-width:720px;margin-top:12px;padding:0 10px}
+.lb .cap h4{color:#fff;font-size:1.15rem;margin-bottom:4px}
+.lb .cap p{font-size:.8rem;color:rgba(255,255,255,.8)}
+.lb .x,.lb .prev,.lb .next{position:absolute;background:rgba(255,255,255,.16);color:#fff;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;width:42px;height:42px;transition:.25s}
+.lb .x:hover,.lb .prev:hover,.lb .next:hover{background:rgba(255,255,255,.32)}
+.lb .x{top:14px;right:14px}
+.lb .prev{left:8px;top:50%;transform:translateY(-50%)}
+.lb .next{right:8px;top:50%;transform:translateY(-50%)}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo">
+      <b>ОБ</b>
+      <div><span>Бекетова О. Б.</span><small>Учитель-логопед</small></div>
+    </a>
+    <nav class="menu">
+      <a href="#about">Обо мне</a>
+      <a href="#activity">Деятельность</a>
+      <a href="#achievements">Достижения</a>
+      <a href="#qualification">Квалификация</a>
+      <a href="#students">Ученики</a>
+      <a href="#methods">Копилка</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="actions">
+      <button class="burger" id="burger" aria-label="Меню"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mob" id="mob">
+  <a href="#about">Обо мне</a>
+  <a href="#activity">Моя деятельность</a>
+  <a href="#achievements">Достижения</a>
+  <a href="#qualification">Повышение квалификации</a>
+  <a href="#students">Мои ученики</a>
+  <a href="#methods">Методическая копилка</a>
+  <a href="#contacts">Контакты</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="wrap grid">
+    <div>
+      <div class="tag">Персональное портфолио педагога</div>
+      <h1>Бекетова<br>Ольга Борисовна</h1>
+      <p class="role">Учитель-логопед · МБОУ «Лицей № 1 имени А. С. Пушкина»</p>
+      <p class="lead">Добро пожаловать на сайт-портфолио! Здесь собраны материалы о педагогическом опыте, повышении квалификации, методических разработках и достижениях моих учеников. Город Нижневартовск, ХМАО — Югра.</p>
+      <div class="btns">
+        <a href="#achievements" class="btn p">Достижения и награды</a>
+        <a href="#methods" class="btn o">Методическая копилка</a>
+      </div>
+      <div class="meta"><span>📍 г. Нижневартовск</span><span>🏛 МБОУ «Лицей № 1 им. А. С. Пушкина»</span></div>
+    </div>
+    <div class="portrait">
+      <div class="pframe"><img src="images/portrait.jpg" alt="Бекетова Ольга Борисовна"></div>
+      <div class="badge"><b>20 подтверждённых материалов</b>Награды, курсы, публикации и успехи воспитанников</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">О педагоге</div><h2>Обо мне</h2><p>Профессиональный путь, педагогические принципы и ключевые направления работы.</p></div>
+    <div class="about">
+      <div class="card reveal">
+        <p>Я — учитель-логопед муниципального бюджетного общеобразовательного учреждения «Лицей № 1 имени Александра Сергеевича Пушкина» города Нижневартовска.</p>
+        <p>В своей работе уделяю особое внимание комплексной диагностике и коррекции нарушений устной и письменной речи, профилактике дисграфии, дислексии, дизорфографии и дискалькулии, а также сопровождению обучающихся с тяжёлыми нарушениями речи и ограниченными возможностями здоровья.</p>
+        <p>Активно применяю здоровьесберегающие технологии, разрабатываю индивидуальные адаптированные программы и коррекционно-развивающие материалы, делюсь практическим опытом с коллегами и родителями, а также привлекаю учеников к проектной, исследовательской и творческой деятельности.</p>
+      </div>
+      <div class="card reveal">
+        <div class="facts">
+          <div class="fact"><i>01</i><div><h4>Должность</h4><p>Учитель-логопед МБОУ «Лицей № 1 им. А. С. Пушкина», г. Нижневартовск</p></div></div>
+          <div class="fact"><i>02</i><div><h4>Курсы и программы</h4><p>Логопедия при ТНР (180 ч.), дисграфия/дислексия/дизорфография/дискалькулия (72 ч.), финансовая грамотность (36 ч.)</p></div></div>
+          <div class="fact"><i>03</i><div><h4>Научно-методическая активность</h4><p>Публикации на портале «Инфоурок», участие в педагогических чтениях и международных симпозиумах</p></div></div>
+          <div class="fact"><i>04</i><div><h4>Наставничество</h4><p>Подготовка победителей и призёров творческих конкурсов, викторин и научно-практических конференций</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="activity">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">Направления работы</div><h2>Моя деятельность</h2><p>Ключевые направления логопедической помощи и педагогического сопровождения обучающихся.</p></div>
+    <div class="acts">
+      <div class="act reveal"><b>01</b><h3>Коррекция письменной речи</h3><p>Преодоление дисграфии, дизорфографии, профилактика и коррекция дислексии и дискалькулии у школьников.</p></div>
+      <div class="act reveal"><b>02</b><h3>Развитие устной речи</h3><p>Отработка звукопроизношения, гласных и согласных звуков и букв как фундамент грамотного чтения и письма.</p></div>
+      <div class="act reveal"><b>03</b><h3>Работа с детьми с ТНР и ОВЗ</h3><p>Организация обучения, воспитания, коррекции нарушений развития и социальной адаптации обучающихся с тяжёлыми речевыми нарушениями.</p></div>
+      <div class="act reveal"><b>04</b><h3>АОП и коррекционно-развивающие программы</h3><p>Разработка индивидуальных адаптированных программ и программ коррекционно-развивающей работы на основе ФАОП.</p></div>
+      <div class="act reveal"><b>05</b><h3>Здоровьесберегающие технологии</h3><p>Применение здоровьесберегающих технологий в коррекционных занятиях с детьми с ОВЗ (победитель конкурса «Школа — территория здоровья», 2026).</p></div>
+      <div class="act reveal"><b>06</b><h3>Проектная и исследовательская работа</h3><p>Руководство индивидуальными логопедическими проектами, научно-практическими работами и творческими конкурсами учеников.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements" class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">Признание и награды</div><h2>Достижения</h2><p>Дипломы, благодарственные письма и профессиональные награды. Нажмите на фото для увеличения.</p></div>
+    <div class="gal g4">
+      <button class="doc reveal" data-slot="1"><div class="box"><img src="images/1.jpg" alt="Диплом Школа – территория здоровья" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">I место · 2026</span><span class="dtitle">«Школа – территория здоровья»</span><span class="dmeta">Департамент образования г. Нижневартовска · дети с ОВЗ</span></div></button>
+      <button class="doc reveal" data-slot="2"><div class="box"><img src="images/2.jpg" alt="Благодарственное письмо Администрации" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Муниципальный уровень · 2026</span><span class="dtitle">Благодарственное письмо Администрации города</span><span class="dmeta">Распоряжение № 532-р от 28.09.2026</span></div></button>
+      <button class="doc reveal" data-slot="3"><div class="box"><img src="images/3.jpg" alt="Благодарность педчтения" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Педчтения · 2025</span><span class="dtitle">Благодарность за участие в чтениях</span><span class="dmeta">г. Москва · индивидуальный подход к ребёнку с ОВЗ</span></div></button>
+      <button class="doc reveal" data-slot="4"><div class="box"><img src="images/4.jpg" alt="Форум Педагоги России" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Всероссийский форум · 2024</span><span class="dtitle">Форум «Педагоги России: инновации в образовании»</span><span class="dmeta">25–29 ноября 2024 г.</span></div></button>
+    </div>
+  </div>
+</section>
+
+<section id="qualification">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">Обучение и профессиональный рост</div><h2>Повышение квалификации</h2><p>Удостоверения, сертификаты вебинаров и международного симпозиума.</p></div>
+    <div class="sub reveal">Удостоверения о повышении квалификации</div>
+    <div class="gal">
+      <button class="doc reveal" data-slot="5"><div class="box"><img src="images/5.jpg" alt="Удостоверение Логопедия ТНР" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Удостоверение · 180 ч.</span><span class="dtitle">Логопедия: обучение и коррекция при ТНР</span><span class="dmeta">ООО «Инфоурок» · 2024 · рег. № 664504</span></div></button>
+      <button class="doc reveal" data-slot="6"><div class="box"><img src="images/6.jpg" alt="Удостоверение Дизорфография" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Удостоверение · 72 ч.</span><span class="dtitle">Дизорфография, дисграфия, дислексия, дискалькулия</span><span class="dmeta">Институт дистанционного обучения · 2023 · № 7204</span></div></button>
+      <button class="doc reveal" data-slot="7"><div class="box"><img src="images/7.jpg" alt="Удостоверение Финансовая грамотность" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Удостоверение · 36 ч.</span><span class="dtitle">Финансовая грамотность</span><span class="dmeta">Сургутский госуниверситет · 2023 · № 40230</span></div></button>
+    </div>
+    <div class="sub reveal">Сертификаты вебинаров и симпозиумов</div>
+    <div class="gal">
+      <button class="doc reveal" data-slot="8"><div class="box"><img src="images/8.jpg" alt="Сертификат симпозиума" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Симпозиум · 2024</span><span class="dtitle">«Проблемы патологии речи»</span><span class="dmeta">РАО, МГПУ · 16–18 октября 2024 г.</span></div></button>
+      <button class="doc reveal" data-slot="9"><div class="box"><img src="images/9.jpg" alt="Сертификат МЕРСИБО АОП" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Вебинар · 2023</span><span class="dtitle">Технологии разработки индивидуальной АОП и КРП</span><span class="dmeta">МЕРСИБО · 14.06.2023 · № 1900481</span></div></button>
+      <button class="doc reveal" data-slot="10"><div class="box"><img src="images/10.jpg" alt="Сертификат МЕРСИБО гласные" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Вебинар · 2023</span><span class="dtitle">Отработка гласных звуков и букв</span><span class="dmeta">МЕРСИБО · 06.04.2023 · № 1865209</span></div></button>
+    </div>
+  </div>
+</section>
+
+<section id="students" class="alt">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">Результаты и победы воспитанников</div><h2>Мои ученики</h2><p>Достижения учеников под руководством Бекетовой Ольги Борисовны.</p></div>
+    <div class="sub reveal">Творческие конкурсы (ДПИ, ИЗО)</div>
+    <div class="gal">
+      <button class="doc reveal" data-slot="11"><div class="box"><img src="images/11.jpg" alt="Диплом Муханов Матвей" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Лауреат II степени · 2025</span><span class="dtitle">Муханов Матвей Сергеевич</span><span class="dmeta">«Единство душ», г. Волгоград</span></div></button>
+      <button class="doc reveal" data-slot="12"><div class="box"><img src="images/12.jpg" alt="Диплом Александров Ярослав" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Лауреат II степени · 2025</span><span class="dtitle">Александров Ярослав Евгеньевич</span><span class="dmeta">«Единство душ», г. Волгоград</span></div></button>
+      <button class="doc reveal" data-slot="13"><div class="box"><img src="images/13.jpg" alt="Диплом Сокотова Татьяна" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Победитель · 2025</span><span class="dtitle">Сокотова Татьяна Андреевна</span><span class="dmeta">«Солнце в ладонях», г. Нижневартовск</span></div></button>
+      <button class="doc reveal" data-slot="14"><div class="box"><img src="images/14.jpg" alt="Диплом Сеченский Матвей" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Победитель · 2026</span><span class="dtitle">Сеченский Матвей</span><span class="dmeta">«Солнце в ладонях», г. Нижневартовск</span></div></button>
+      <button class="doc reveal" data-slot="15"><div class="box"><img src="images/15.jpg" alt="Диплом Салиева Полина" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Победитель · 2026</span><span class="dtitle">Салиева Полина</span><span class="dmeta">«Солнце в ладонях», г. Нижневартовск</span></div></button>
+    </div>
+    <div class="sub reveal">Интеллектуальные викторины</div>
+    <div class="gal">
+      <button class="doc reveal" data-slot="16"><div class="box"><img src="images/16.jpg" alt="Диплом Муханов Путь к звёздам" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">I степень · 2023</span><span class="dtitle">Муханов Матвей — «Путь к звёздам»</span><span class="dmeta">Центр «Летописец»</span></div></button>
+      <button class="doc reveal" data-slot="17"><div class="box"><img src="images/17.jpg" alt="Диплом Юзбекова Дорогами Победы" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">II степень · 2023</span><span class="dtitle">Юзбекова Сабрина — «Дорогами Победы»</span><span class="dmeta">Центр «Летописец»</span></div></button>
+    </div>
+    <div class="sub reveal">Научно-практическая конференция</div>
+    <div class="gal">
+      <button class="doc reveal" data-slot="18"><div class="box"><img src="images/18.jpg" alt="Диплом Украинец Дарья" loading="lazy"><span class="zoom">↗</span></div><div class="info"><span class="dtag">Победитель в номинации · 2026</span><span class="dtitle">Украинец Дарья, 4Б класс</span><span class="dmeta">НОУ «Горизонты открытий»</span></div></button>
+    </div>
+  </div>
+</section>
+
+<section id="methods">
+  <div class="wrap">
+    <div class="head reveal"><div class="label">Публикации и разработки</div><h2>Методическая копилка</h2><p>Авторские материалы, прошедшие проверку и получившие высокую оценку проекта «Инфоурок».</p></div>
+    <div class="meth">
+      <article class="card meth reveal">
+        <div class="box" data-slot="19"><img src="images/19.jpg" alt="Свидетельство Инфоурок проект" loading="lazy"><span class="zoom">↗</span></div>
+        <div class="mb">
+          <h3>Индивидуальный логопедический проект «Моё путешествие в страну Красивой речи»</h3>
+          <p>Свидетельство о размещении авторского материала на сайте infourok.ru (№ УЮ95320587 от 03.06.2026).</p>
+          <div class="ma"><a class="btn p" href="https://infourok.ru/individualnyj-logopedicheskij-proekt-moyo-puteshestvie-v-stranu-krasivoj-rechi-8247824.html" target="_blank" rel="noopener">Открыть публикацию</a></div>
+        </div>
+      </article>
+      <article class="card meth reveal">
+        <div class="box" data-slot="20"><img src="images/20.jpg" alt="Свидетельство Инфоурок мастер-класс" loading="lazy"><span class="zoom">↗</span></div>
+        <div class="mb">
+          <h3>Мастер-класс для родителей «Трудности в обучении из-за недостатков речи»</h3>
+          <p>Свидетельство о размещении авторского материала на сайте infourok.ru (№ ЭН73542323 от 03.06.2026).</p>
+          <div class="ma"><a class="btn p" href="https://infourok.ru/master-klass-uchitelya-logopeda-dlya-roditelej-na-temu-trudnosti-v-obuchenii-iz-za-nedostatkov-rechi-8247808.html" target="_blank" rel="noopener">Открыть публикацию</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <div class="contacts reveal">
+      <div>
+        <div class="label" style="color:#B9D3BE">Связь и сотрудничество</div>
+        <h2>Контакты</h2>
+        <p>Буду рада профессиональному обмену опытом, сотрудничеству с коллегами, родителями и организаторами педагогических и творческих проектов.</p>
+      </div>
+      <div class="clist">
+        <div><b>Педагог</b><span>Бекетова Ольга Борисовна</span></div>
+        <div><b>Должность</b><span>Учитель-логопед</span></div>
+        <div><b>Место работы</b><span>МБОУ «Лицей № 1 имени А. С. Пушкина»</span></div>
+        <div><b>Город</b><span>Нижневартовск, ХМАО — Югра</span></div>
+        <div><b>Публикации</b><span><a href="https://infourok.ru" target="_blank" rel="noopener" style="color:#C9DFCE;text-decoration:underline">Профиль на Infourok.ru</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Бекетова Ольга Борисовна</b> — учитель-логопед МБОУ «Лицей № 1 имени А. С. Пушкина», г. Нижневартовск</p>
+    <p style="margin-top:6px">Персональное портфолио педагога · Оригиналы документов сохранены</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb">
+  <button class="x" id="lbX">✕</button>
+  <button class="prev" id="lbPrev">‹</button>
+  <img id="lbImg" alt="">
+  <button class="next" id="lbNext">›</button>
+  <div class="cap"><h4 id="lbTitle"></h4><p id="lbDesc"></p></div>
+</div>
+
+<script>
+const meta={
+ "1":["Диплом победителя I место — конкурс «Школа – территория здоровья»","Департамент образования администрации г. Нижневартовска, 2026 г. Номинация: «Лучший конспект урока с применением здоровьесберегающих технологий с детьми ОВЗ»."],
+ "2":["Благодарственное письмо Администрации города Нижневартовска","За профессиональные достижения, безупречный труд. Распоряжение от 28.09.2026 № 532-р. Глава города Д. А. Кощенко."],
+ "3":["Благодарность за участие в педагогических чтениях","«Обеспечение индивидуального педагогического подхода к ребенку с ОВЗ с учетом специфики и выраженности нарушения развития». г. Москва, 2025 г."],
+ "4":["Благодарственное письмо форума «Педагоги России»","За содействие в обучении и социализации детей с ментальными нарушениями. 25–29 ноября 2024 г."],
+ "5":["Удостоверение о повышении квалификации ПК 00669119","ООО «Инфоурок», 2024 г. «Логопедия: организация обучения, воспитание, коррекция нарушений развития и социальной адаптации обучающихся с тяжёлыми речевыми нарушениями», 180 ч. Рег. № 664504."],
+ "6":["Удостоверение о повышении квалификации 860400028935","АНО ДПО «Институт дистанционного обучения», 2023 г. «Дизорфография, дисграфия, дислексия, дискалькулия», 72 ч. Рег. № 7204."],
+ "7":["Удостоверение о повышении квалификации 862413651302","БУ ВО «Сургутский государственный университет», 2023 г. «Первые шаги по ступенькам финансовой грамотности», 36 ч. Рег. № 40230."],
+ "8":["Сертификат II Международного симпозиума «Проблемы патологии речи»","РАО, МГПУ, «Школа воспитания». 16–18 октября 2024 г."],
+ "9":["Сертификат вебинара МЕРСИБО № 1900481","«Технологии разработки индивидуальной АОП…». 14 июня 2023 г., 3 акад. часа."],
+ "10":["Сертификат вебинара МЕРСИБО № 1865209","«Отработка гласных звуков и букв как фундамент профилактики и коррекции дисграфии и дислексии». 6 апреля 2023 г., 2 акад. часа."],
+ "11":["Диплом лауреата II степени — Муханов Матвей Сергеевич","II Инклюзивный Всероссийский конкурс-фестиваль «Единство душ», г. Волгоград, 2025. ДПИ, ИЗО — «Сказка о рыбаке и рыбке». Руководитель: Бекетова О. Б. Приказ № 28 от 12.10.2025."],
+ "12":["Диплом лауреата II степени — Александров Ярослав Евгеньевич","II Инклюзивный Всероссийский конкурс-фестиваль «Единство душ», г. Волгоград, 2025. ДПИ, ИЗО — «Птица счастья». Руководитель: Бекетова О. Б. Приказ № 28 от 12.10.2025."],
+ "13":["Диплом победителя — Сокотова Татьяна Андреевна","Городской фестиваль «Солнце в ладонях», г. Нижневартовск, 2025. Номинация «Декоративно-прикладное творчество». Руководитель: Бекетова О. Б."],
+ "14":["Диплом победителя — Сеченский Матвей","Городской фестиваль «Солнце в ладонях», г. Нижневартовск, 2026. Номинация «Декоративно-прикладное творчество». Руководитель: Бекетова О. Б."],
+ "15":["Диплом победителя — Салиева Полина","Городской фестиваль «Солнце в ладонях», г. Нижневартовск, 2026. Номинация «Декоративно-прикладное творчество». Руководитель: Бекетова О. Б."],
+ "16":["Диплом I степени — Муханов Матвей","Центр «Летописец». Победитель всероссийского комплекса «Путь к звёздам», посвящённого Дню космонавтики. Номинация: Викторина. Руководитель: Бекетова О. Б. Приказ № 15 от 09.03.2023."],
+ "17":["Диплом II степени — Юзбекова Сабрина","Центр «Летописец». Призёр всероссийского комплекса «Дорогами Победы», посвящённого Дню Победы. Номинация: Викторина. Руководитель: Бекетова О. Б. Приказ № 16 от 09.04.2023."],
+ "18":["Диплом победителя в номинации — Украинец Дарья","V научно-практическая конференция НОУ «Горизонты открытий», г. Нижневартовск, 2026. Номинация «За глубину изучения вопроса». Ученица 4Б класса. Научный руководитель: Бекетова О. Б."],
+ "19":["Свидетельство Инфоурок — проект «Моё путешествие в страну Красивой речи»","Инфоурок, № УЮ95320587 от 03.06.2026."],
+ "20":["Свидетельство Инфоурок — мастер-класс для родителей","Инфоурок, № ЭН73542323 от 03.06.2026."]
+};
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbT=document.getElementById('lbTitle'),lbD=document.getElementById('lbDesc');
+let cur=null;
+const ids=Object.keys(meta);
+function open(s){cur=s;show();lb.classList.add('on');document.body.style.overflow='hidden'}
+function show(){const m=meta[cur]||['',''];lbImg.src='images/'+cur+'.jpg';lbImg.alt=m[0];lbT.textContent=m[0];lbD.textContent=m[1]}
+function step(d){let i=ids.indexOf(cur);if(i<0)i=0;cur=ids[(i+d+ids.length)%ids.length];show()}
+document.getElementById('lbX').onclick=()=>{lb.classList.remove('on');document.body.style.overflow='';lbImg.src=''};
+document.getElementById('lbPrev').onclick=()=>step(-1);
+document.getElementById('lbNext').onclick=()=>step(1);
+lb.onclick=e=>{if(e.target===lb)document.getElementById('lbX').onclick()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')document.getElementById('lbX').onclick();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+document.addEventListener('click',e=>{const d=e.target.closest('[data-slot]');if(!d)return;const s=d.getAttribute('data-slot');if(meta[s]){e.preventDefault();open(s)}});
+let tX=0;lb.addEventListener('touchstart',e=>tX=e.changedTouches[0].screenX,{passive:true});lb.addEventListener('touchend',e=>{const d=tX-e.changedTouches[0].screenX;if(Math.abs(d)>50)step(d>0?1:-1)},{passive:true});
+const burger=document.getElementById('burger'),mob=document.getElementById('mob');
+burger.onclick=()=>{mob.classList.toggle('open');burger.classList.toggle('on')};
+mob.querySelectorAll('a').forEach(a=>a.onclick=()=>{mob.classList.remove('open');burger.classList.remove('on')});
+const revs=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});revs.forEach(r=>io.observe(r))}else revs.forEach(r=>r.classList.add('in'));
+</script>
+</body>
+</html>
